@@ -1,0 +1,22 @@
+<section id="skills" class="skills-section">
+  <div class="container">
+    <h2 class="section-title">Mes Compétences Techniques</h2>
+    
+    <div class="skills-grid">
+      @for (category of skillCategories; track category.title) {
+        <div class="skill-card">
+          <div class="card-header">
+            <span class="icon">{{ category.icon }}</span>
+            <h3>{{ category.title }}</h3>
+          </div>
+          
+          <div class="tags-container">
+            @for (skill of category.skills; track skill) {
+              <span class="tag">{{ skill }}</span>
+            }
+          </div>
+        </div>
+      }
+    </div>
+  </div>
+</section>

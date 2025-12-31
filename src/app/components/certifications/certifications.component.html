@@ -1,0 +1,26 @@
+<section id="certifications" class="certifications-section">
+  <div class="container">
+    <h2 class="section-title">Mes Certifications</h2>
+    
+    <div class="cert-grid">
+  @for (cert of certifications; track cert.title) {
+    <a [href]="cert.credentialLink" target="_blank" class="cert-card">
+      
+        <div class="logo-container">
+            <img [src]="cert.logo" [alt]="cert.issuer">
+          </div>
+
+      <div class="cert-content">
+        <h3>{{ cert.title }}</h3>
+        <div class="cert-meta">
+          <span class="issuer">🏛️ {{ cert.issuer }}</span>
+          <span class="date">📅 {{ cert.date }}</span>
+        </div>
+      </div>
+      
+      <div class="external-link-icon">
+        🔗
+      </div>
+    </a>
+  }
+</div>

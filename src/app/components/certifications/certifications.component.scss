@@ -1,0 +1,108 @@
+.certifications-section {
+  padding: 5rem 0;
+  background-color: white;
+
+  .container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+
+  .section-title {
+    text-align: center;
+    font-size: 3.2rem;
+    margin-bottom: 3.5rem;
+    color: #333;
+    font-weight: 900;
+    letter-spacing: -1px;
+    &::after {
+      content: '';
+      display: block;
+      width: 80px;
+      height: 5px;
+      background: #dd0031;
+      margin: 15px auto 0;
+      border-radius: 3px;
+    }
+  }
+
+  .cert-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(420px, 1fr));
+    gap: 1.8rem;
+  }
+
+  .cert-card {
+    background: #fff;
+    border: 1px solid #eee;
+    border-radius: 14px;
+    padding: 1.8rem;
+    display: flex;
+    align-items: center;
+    gap: 1.8rem;
+    text-decoration: none;
+    transition: all 0.2s ease;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.02);
+
+    &:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 10px 20px rgba(0,0,0,0.08);
+      border-color: #dd0031;
+    }
+
+    .logo-container {
+      width: 70px;
+      height: 70px;
+      flex-shrink: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: white;
+      
+      img {
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+      }
+    }
+
+    .cert-content {
+      flex-grow: 1;
+
+      h3 {
+        margin: 0 0 0.6rem 0;
+        font-size: 1.25rem;
+        font-weight: 800;
+        color: #1e1e24;
+        line-height: 1.4;
+      }
+
+      .cert-meta {
+        font-size: 1rem;
+        color: #666;
+        font-weight: 500;
+        
+        .separator {
+          margin: 0 6px;
+          color: #ccc;
+        }
+      }
+    }
+
+    .external-link-icon {
+      color: #ccc;
+      font-size: 1.5rem;
+    }
+    
+    &:hover .external-link-icon {
+      color: #dd0031;
+    }
+  }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .cert-grid {
+    grid-template-columns: 1fr; /* Une seule colonne sur mobile */
+  }
+}

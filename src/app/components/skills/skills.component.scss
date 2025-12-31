@@ -1,0 +1,90 @@
+.skills-section {
+  padding: 5rem 0;
+  background-color: white;
+
+  .container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+
+  .section-title {
+    text-align: center;
+    font-size: 3.2rem;
+    margin-bottom: 3.5rem;
+    color: #333;
+    font-weight: 900;
+    letter-spacing: -1px;
+    position: relative;
+    
+    &::after {
+      content: '';
+      display: block;
+      width: 80px;
+      height: 5px;
+      background: #dd0031;
+      margin: 15px auto 0;
+      border-radius: 3px;
+    }
+  }
+
+  .skills-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 2.5rem;
+  }
+
+  .skill-card {
+    background: #fff;
+    border: 1px solid #eee;
+    border-radius: 12px;
+    padding: 2.5rem;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+
+    &:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+      border-color: #dd0031;
+    }
+
+    .card-header {
+      display: flex;
+      align-items: center;
+      gap: 1.2rem;
+      margin-bottom: 1.8rem;
+
+      .icon {
+        font-size: 2.8rem;
+      }
+
+      h3 {
+        margin: 0;
+        font-size: 1.5rem;
+        color: #1e1e24;
+        font-weight: 800;
+      }
+    }
+
+    .tags-container {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.9rem;
+
+      .tag {
+        background-color: #f0f2f5;
+        color: #555;
+        padding: 0.6rem 1.2rem;
+        border-radius: 25px;
+        font-size: 1rem;
+        font-weight: 600;
+        transition: background 0.2s;
+
+        &:hover {
+          background-color: #1e1e24;
+          color: white;
+        }
+      }
+    }
+  }
+}

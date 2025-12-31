@@ -1,0 +1,48 @@
+<section id="contact" class="contact-section">
+  <div class="container">
+    
+    <div class="contact-info">
+      <h2>Me Contacter</h2>
+      <p>
+        Je suis actuellement à la recherche d'un <strong>Stage PFE</strong> (Février 2026).
+        N'hésitez pas à me contacter pour discuter de vos projets.
+      </p>
+
+      <div class="info-items">
+        <a [href]="'mailto:' + contactInfo.email" class="item">
+          <span class="icon">📧</span>
+          <span>{{ contactInfo.email }}</span>
+        </a>
+
+        <a [href]="'tel:' + contactInfo.phone" class="item">
+          <span class="icon">📞</span>
+          <span>{{ contactInfo.phone }}</span>
+        </a>
+
+        <a [href]="contactInfo.linkedin" target="_blank" class="item">
+          <span class="icon">💼</span>
+          <span>Mon Profil LinkedIn</span>
+        </a>
+        
+        <div class="item">
+          <span class="icon">📍</span>
+          <span>{{ contactInfo.location }}</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="contact-form-placeholder">
+      <h3>Envoyer un message</h3>
+      <form onsubmit="return false;"> <input type="text" placeholder="Votre Nom" required>
+        <input type="email" placeholder="Votre Email" required>
+        <textarea rows="4" placeholder="Votre Message"></textarea>
+        <button type="submit">Envoyer</button>
+      </form>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <p>&copy; {{ currentYear }} Abdelilah Baaqqa. Tous droits réservés.</p>
+  </div>
+</section>
